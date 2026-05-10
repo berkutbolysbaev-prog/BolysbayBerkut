@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Электрондық оқулық</title>
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+body{
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:white;
+}
+header{
+text-align:center;
+padding:30px;
+background:rgba(255,255,255,0.1);
+backdrop-filter:blur(10px);
+}
+header h1{
+font-size:32px;
+margin-bottom:10px;
+}
+header p{
+font-size:18px;
+}
+nav{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:10px;
+padding:20px;
+}
+nav button{
+padding:12px 18px;
+border:none;
+border-radius:10px;
+background:#00c6ff;
+color:white;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+nav button:hover{
+background:#0072ff;
+transform:scale(1.05);
+}
+section{
+display:none;
+padding:30px;
+max-width:1000px;
+margin:auto;
+background:rgba(255,255,255,0.08);
+border-radius:15px;
+margin-bottom:20px;
+}
+section.active{
+display:block;
+animation:fade 0.5s;
+}
+@keyframes fade{
+from{opacity:0;transform:translateY(20px);}
+to{opacity:1;transform:translateY(0);}
+}
+h2{
+margin-bottom:15px;
+color:#00eaff;
+}
+ul{
+padding-left:20px;
+}
+input[type=radio]{
+margin-right:8px;
+}
+.test button{
+margin-top:15px;
+padding:10px 20px;
+border:none;
+background:#00ff95;
+color:black;
+font-weight:bold;
+border-radius:10px;
+cursor:pointer;
+}
+footer{
+text-align:center;
+padding:20px;
+font-size:14px;
+opacity:0.8;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Электрондық оқулық</h1>
+<p>Дәрістік материалдардың, ғылыми баяндамалардың және т.б. презентацияларын жобалау және құру</p>
+<p><b>Орындаған: Болысбай Бүркіт</b></p>
+</header>
+<nav>
+<button onclick="showTab(0)">Басты бет</button>
+<button onclick="showTab(1)">Кіріспе</button>
+<button onclick="showTab(2)">Теория</button>
+<button onclick="showTab(3)">Түрлері</button>
+<button onclick="showTab(4)">PowerPoint</button>
+<button onclick="showTab(5)">Ғылыми баяндама</button>
+<button onclick="showTab(6)">ИИ</button>
+<button onclick="showTab(7)">Видео</button>
+<button onclick="showTab(8)">PDF</button>
+<button onclick="showTab(9)">Тест</button>
+<button onclick="showTab(10)">Қорытынды</button>
+</nav>
+<section class="active">
+<h2>Басты бет</h2>
+<p>Бұл электрондық оқулық презентация жасауды үйретеді. Мұнда PowerPoint, ИИ қолдану, ғылыми баяндама жасау жолдары берілген.</p>
+</section>
+<section>
+<h2>Кіріспе</h2>
+<p>Қазіргі заманда презентация жасау – маңызды дағды. Сабақта, жұмыста, университетте презентация жиі қолданылады.</p>
+</section>
+<section>
+<h2>Теория</h2>
+<p>Презентация – ақпаратты көрнекі түрде жеткізу тәсілі. Ол мәтін, сурет, графика, видео арқылы жасалады.</p>
+</section>
+<section>
+<h2>Презентация түрлері</h2>
+<ul>
+<li>Оқу презентациясы</li>
+<li>Ғылыми баяндама</li>
+<li>Жоба қорғау</li>
+<li>Жарнамалық презентация</li>
+<li>Видео презентация</li>
+</ul>
+</section>
+<section>
+<h2>PowerPoint жасау</h2>
+<p>Microsoft PowerPoint арқылы:</p>
+<ul>
+<li>Жаңа слайд ашу</li>
+<li>Тақырып жазу</li>
+<li>Сурет қосу</li>
+<li>Анимация беру</li>
+<li>Дизайн таңдау</li>
+</ul>
+</section>
+<section>
+<h2>Ғылыми баяндама</h2>
+<p>Ғылыми баяндамада:</p>
+<ul>
+<li>Тақырып</li>
+<li>Мақсат</li>
+<li>Зерттеу әдісі</li>
+<li>Нәтиже</li>
+<li>Қорытынды</li>
+</ul>
+</section>
+<section>
+<h2>ИИ қолдану</h2>
+<p>Жасанды интеллект арқылы презентация тез жасалады.</p>
+<ul>
+<li>ChatGPT – мәтін жазады</li>
+<li>Canva – дизайн жасайды</li>
+<li>Gamma – автоматты презентация</li>
+<li>Beautiful.ai – дайын шаблондар</li>
+</ul>
+</section>
+<section>
+<h2>Видео презентация</h2>
+<p>Видео презентацияда дыбыс, анимация, кадрлар қолданылады. Canva, CapCut арқылы жасауға болады.</p>
+</section>
+<section>
+<h2>PDF файл</h2>
+<p>Дайын презентацияны PDF форматына сақтауға болады. Бұл басып шығаруға ыңғайлы.</p>
+</section>
+<section class="test">
+<h2>Тест</h2>
+<p>1. Презентация жасауға арналған бағдарлама?</p>
+<label><input type="radio" name="q1">Word</label><br>
+<label><input type="radio" name="q1" id="true">PowerPoint</label><br>
+<label><input type="radio" name="q1">Paint</label><br>
+<button onclick="checkTest()">Жауап тексеру</button>
+<p id="result"></p>
+</section>
+<section>
+<h2>Қорытынды</h2>
+<p>Презентация жасау – қазіргі заманның маңызды қабілеті. PowerPoint және ИИ құралдары жұмысты жеңілдетеді.</p>
+</section>
+<footer>
+© 2026 Электрондық оқулық | Болысбай Бүркіт
+</footer>
+<script>
+function showTab(index){
+let tabs=document.querySelectorAll("section");
+tabs.forEach(tab=>tab.classList.remove("active"));
+tabs[index].classList.add("active");
+}
+function checkTest(){
+if(document.getElementById("true").checked){
+document.getElementById("result").innerHTML="Дұрыс жауап!";
+}else{
+document.getElementById("result").innerHTML="Қате жауап!";
+}
+}
+</script>
+</body>
+</html>
